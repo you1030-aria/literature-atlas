@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献 Atlas"
+  short_description: "从研究主题检索和筛选文献，生成可搜索、可按引文跳回原文的研究地图"
+  default_prompt: "用 $literature-atlas 为我的研究主题制作一份能检索、能点回论文原文的文献 Atlas。"
