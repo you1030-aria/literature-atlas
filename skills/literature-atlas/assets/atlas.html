@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="@@lang@@"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@title@@ · Literature Atlas</title><style>@@css@@</style></head>
+<body><div class="shell"><header class="mast"><div class="imprint">Literature Atlas</div><nav aria-label="Atlas"><a href="#synthesis">@@overview@@</a><a href="#library">@@library@@</a><a href="#methods">@@method@@</a></nav></header>
+<main><header class="hero"><h1>@@title@@</h1><p class="scope">@@scope@@</p><div class="stats"><div><b>@@size@@</b>@@works@@</div><div><b>@@keys@@</b>@@key@@</div><div><b>@@group_count@@</b>@@groups@@</div></div></header>
+<div class="reading"><section id="synthesis"><h2>@@overview@@</h2>@@overview_html@@</section><aside aria-labelledby="year-title"><h2 id="year-title">@@years@@</h2><div class="years" tabindex="0">@@bars@@</div></aside></div>
+<section id="library"><div class="sect-head"><h2>@@library@@</h2><output id="count" role="status" aria-live="polite" data-format="@@count@@">@@size@@</output></div>
+<form id="controls" role="search"><label class="search-label"><span>@@search@@</span><input type="search" name="q" autocomplete="off" placeholder="@@search@@"></label><div class="filters">@@filters@@
+<label>@@sort@@<select name="sort"><option value="priority">@@by_tier@@</option><option value="new">@@by_new@@</option><option value="old">@@by_old@@</option></select></label><button type="reset">@@reset@@</button></div></form>
+<p id="no-results" hidden>@@empty@@</p><div id="works">@@cards@@</div></section>
+<section id="methods"><h2>@@method@@</h2><p class="meta">@@date@@</p><p>@@disposition@@</p><ul>@@limits@@</ul><div class="scroll"><table><thead><tr>@@columns@@</tr></thead><tbody>@@search_rows@@</tbody></table></div>@@earlier@@</section>
+</main></div><button type="button" id="back" hidden>↑ @@resetcite@@</button><script>@@js@@</script></body></html>
